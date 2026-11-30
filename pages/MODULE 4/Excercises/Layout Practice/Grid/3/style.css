@@ -1,0 +1,79 @@
+.container{
+    display: grid;
+    grid-template-columns: 3fr 3fr 3fr;
+    gap: 10px;
+    grid-template-rows: 150px 100px 200px;
+}
+
+.games{
+    display: grid;
+    font-size: 55px;
+    height:100px;
+    place-items: center;
+    font-family: 'Arial Black', Impact, sans-serif;
+    font-weight: 900px;
+    text-transform: uppercase;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.games:nth-child(1){
+    background-image: url('https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/mainframe/dynamic-config/homepage/11/conversions/01M8FF5XTAGBHQHSY9FWYZJ0FD-webp.webp');
+    background-position: center;
+    background-image: red;
+}
+.games:nth-child(2){
+    background-image: url('https://monstervine.com/wp-content/uploads/2025/09/PAX-Autocratica-key-art.jpg');
+    background-size: cover;
+    background-position: center;
+    background-image: blue;
+}
+.games:nth-child(3){
+    background-image: url('https://cdn.mos.cms.futurecdn.net/BdYDWuhXkSqoJWkAMWu6rR-1920-80.jpg');
+    background-size: cover;
+    background-position: center;
+    background-image: lightblue;
+}
+.games:nth-child(4){
+    background-image: url('https://www.oncehuman.game/m/gw/20250415093254/img/KV6_9fe8b5fb.jpg');
+    background-size: cover;
+    background-position: center;
+    background-image: limegreen;
+}
+.games:nth-child(5){
+    background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/644eb087007768417a847e52c38eeaf34b57fd12/page_bg_raw.jpg?t=1794474878');
+    background-size: cover;
+    background-position: center;
+    background-image: green;
+}
+.games:nth-child(6){
+    background-image: url('https://www.lt3.tv/wp-content/uploads/2025/09/JumpSpace_Keyart_Layered_4k-No-Logo-985x720.png');
+    background-size: cover;
+    background-position: center;
+    background-image: purple;
+}
+.games:nth-child(7){
+    background-image: url('https://images.rpgsite.net/image/a3ecf1c/139812/original/DendritSigns.png');
+    background-size: cover;
+    background-position: center;
+    background-image: orange;
+}
+.games:nth-child(8){
+    background-image: url('https://variety.com/wp-content/uploads/2018/09/roblox.png?w=1000&h=667&crop=1');
+    background-size: cover;
+    background-position: center;
+    background-image: yellow;
+}
+.games:nth-child(9){
+    background-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928870/page_bg_raw.jpg?t=1746133966');
+    background-size: cover;
+    background-position: center;
+    background-image: pink;
+}
+.games:nth-child(10){
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFyH2L0zMNszI7zon72fcu2mOsZ_RxDIUTqzcO4ChmGQX8ZAENnAmB17eQ&s=10');
+    background-size: cover;
+    background-position: center;
+    background-image: rgb(161, 4, 109);
+}
