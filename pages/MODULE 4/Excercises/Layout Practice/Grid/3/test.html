@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    .image-text {
+      /* 1. Make the font large and thick so the image is clearly visible */
+      font-family: 'Arial Black', Impact, sans-serif;
+      font-size: 120px;
+      font-weight: 900;
+      text-transform: uppercase;
+      
+      /* 2. Add your image as the background */
+      background-image: url('https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/mainframe/dynamic-config/homepage/11/conversions/01M8FF5XTAGBHQHSY9FWYZJ0FD-webp.webp');
+      background-size: cover;
+      background-position: center;
+      
+      /* 3. Set a fallback color in case the image fails to load */
+      color: #333333;
+      
+      /* 4. Clip the background to the text and make the fill transparent */
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 class="image-text">HELLO WORLD</h1>
+
+</body>
+</html>
