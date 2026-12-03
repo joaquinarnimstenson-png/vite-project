@@ -10,24 +10,22 @@
     grid-template-columns: 150px 150px 150px; 
 }
 
-.card:first-child{
+.card:first-child {
   grid-column: span 2;
   grid-row: span 2;
 }
 
-.card:nth-child(3){
+.card:nth-child(3) {
   grid-column: 3;
   grid-row: 2/4;
 }
-
 
 /*
 .container .card {
     display: grid;
     grid-column: span 2; 
 }
- */
- 
+*/
  
 .card {
   width: 100%; 
