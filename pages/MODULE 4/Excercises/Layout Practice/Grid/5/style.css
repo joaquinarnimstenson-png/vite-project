@@ -9,23 +9,22 @@
     padding: 20px;
 }
 
-.card:first-child{
+.card:first-child {
   grid-column: 1/3;
   grid-row: 1;
 }
-.card:nth-child(3){
+
+.card:nth-child(3) {
   grid-column: 3;
   grid-row: 2/4;
 }
-
 
 /*
 .container .card {
     display: grid;
     grid-column: span 2; 
 }
- */
- 
+*/
 
 .card {
   width: 100%; 
