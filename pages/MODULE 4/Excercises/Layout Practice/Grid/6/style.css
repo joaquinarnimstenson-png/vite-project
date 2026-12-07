@@ -42,6 +42,15 @@ main {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
+#hobbies {
+    margin-bottom: 5px;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 10px;
+}
+
 .sidebar {
     grid-column: 4;
     grid-row: 2/4;
@@ -52,7 +61,7 @@ main {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
-.sidenav {
+nav {
     grid-column: 1;
     grid-row: 2/4;
     text-align: center;
@@ -75,9 +84,9 @@ form {
     width: 100%; 
     height: 100%; 
     text-align: center;
-    border-radius: 8px; 
-    
+    border-radius: 8px;
 }
+
 .form-group {
     box-sizing: border-box;
     width: 100%;
@@ -89,6 +98,7 @@ form {
     place-items: center;
     margin-bottom: 10px;
 }
+
 footer {
     grid-column: 1/5;
     grid-row: 4;
