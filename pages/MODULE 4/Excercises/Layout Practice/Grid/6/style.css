@@ -65,6 +65,7 @@ form {
     height: 100%; 
     text-align: center;
     border-radius: 8px;
+    gap: 15px;
 }
 
 .form-group {
@@ -77,4 +78,16 @@ form {
     box-sizing: border-box;
     place-items: center;
     margin-bottom: 10px;
+    min-width: 0;
+    gap: 10px;
+}
+
+input[type="file"] {
+    width: 100%;
+    max-width: 100%;
+    padding: 8px;
+    border: 2px dashed rgb(0, 118, 253);
+    border-radius: 6px;
+    background-color:rgb(255, 255, 255);
+    cursor:pointer;
 }
