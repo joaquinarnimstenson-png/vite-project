@@ -1,0 +1,46 @@
+*{
+     box-sizing: border-box; /* Ensures that padding and border are included in the element's total width and height */
+}
+
+
+body {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr ;
+    grid-template-rows: 1fr 1fr 1fr 1fr ;
+    padding: 20px;
+    grid-template-rows: 200px 200px 200px 200px ; 
+}
+
+header {
+    grid-column: 1/6;
+    grid-row: 1;
+}
+
+nav{
+    grid-column: 2;
+    grid-row: 2/4;
+}
+
+main {
+    grid-column: 3/6;
+    grid-row: 2/4;
+}
+
+.sidebar {
+    grid-column: 1;
+    grid-row: 2/4;
+}
+
+footer {
+    grid-column: 1/6;
+    grid-row: 4;
+}
+
+
+header, nav, main, .sidebar, footer {
+    text-align: center;
+    padding: 10px; 
+    border-radius: 8px; 
+    border: 5px solid #380000;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);   
+}
