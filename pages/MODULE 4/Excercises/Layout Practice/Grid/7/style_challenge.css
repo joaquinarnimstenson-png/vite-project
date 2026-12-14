@@ -2,7 +2,7 @@
      box-sizing: border-box; /* Ensures that padding and border are included in the element's total width and height */
 }
 
-/*body {
+body {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr ;
     grid-template-areas: 
@@ -13,9 +13,9 @@
     gap: 20px;
     padding: 20px;
     
-}*/
+}
 
-body {
+/*body {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr ;
     grid-template-rows: 1fr 1fr 1fr 1fr ;
@@ -46,7 +46,7 @@ main {
 footer {
     grid-column: 1/6;
     grid-row: 4;
-}
+}*/
 
 
 header, nav, main, .sidebar, footer {
@@ -57,22 +57,8 @@ header, nav, main, .sidebar, footer {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);   
 }
 
-/*header {grid-area: header;}
+header {grid-area: header;}
 nav {grid-area: side-nav;}
 main {grid-area: main-content;}
 .sidebar {grid-area: sidebar;}
-footer {grid-area: footer;}*/
-
-
-
-
-/*
-.container .card {
-    display: grid;
-    grid-column: span 2; 
-}
-*/
-
-
-
-
+footer {grid-area: footer;}
