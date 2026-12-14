@@ -12,7 +12,7 @@ body {
     "footer footer footer footer footer";
     gap: 20px;
     padding: 20px;
-    
+    min-height: 100vh
 }
 
 
