@@ -2,6 +2,19 @@
      box-sizing: border-box; /* Ensures that padding and border are included in the element's total width and height */
 }
 
+/*body {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr ;
+    grid-template-areas: 
+    "header header header header header" 
+    "sidebar side-nav main-content main-content main-content"
+    "sidebar side-nav main-content main-content main-content"
+    "footer footer footer footer footer";
+    gap: 20px;
+    padding: 20px;
+    
+}*/
+
 
 body {
     display: grid;
