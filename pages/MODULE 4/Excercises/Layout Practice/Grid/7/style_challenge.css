@@ -6,9 +6,9 @@
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr ;
     grid-template-areas: 
-    "header header header header side-nav" 
-    "sidebar main-content main-content main-content side-nav"
-    "sidebar main-content main-content main-content side-nav"
+    "header header header header header" 
+    "side-nav main-content main-content main-content sidebar"
+    "side-nav main-content main-content main-content sidebar"
     "footer footer footer footer footer";
     gap: 20px;
     padding: 20px;
