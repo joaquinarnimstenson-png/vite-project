@@ -1,0 +1,13 @@
+/* template
+ body {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}*/
+
+
+body {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(max(250px, calc((100% - 2rem) / 3)), 1fr));
+}
